@@ -138,6 +138,7 @@ Pantalla informativa para:
 - Diseño responsive y mobile-first
 - Interfaz intuitiva y moderna
 
-## Licencia
-
-Propiedad de la Municipalidad de Las Condes
+## 👨‍💻 Autor  
+**Angelo Aste**  
+Desarrollador Full Stack  
+GitHub: https://github.com/AngeloAste
